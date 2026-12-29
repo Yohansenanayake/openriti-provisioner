@@ -1,0 +1,32 @@
+name: "🐞 Report a Bug"
+description: Report unexpected behavior during provisioning or recovery.
+labels: ["Type/Bug"]
+body:
+  - type: textarea
+    id: background
+    attributes:
+      label: Description
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Include minimal steps and sanitized configuration. Remove credentials, kubeconfigs and private endpoints.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Which provisioner version or commit does this concern?
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment Details
+      description: Include cluster topology and relevant Kubernetes, Crossplane, provider and OpenRiti versions.
+    validations:
+      required: false

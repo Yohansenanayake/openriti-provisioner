@@ -1,0 +1,25 @@
+name: "🚀 Improvement Request"
+description: Suggest a change to an existing workflow.
+labels: ["Type/Improvement"]
+body:
+  - type: textarea
+    id: limitation
+    attributes:
+      label: Current Limitation
+      description: Which step is difficult or unreliable today?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested Improvement
+      description: What should change and how would you verify it?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Which provisioner version or commit does this concern?
+    validations:
+      required: false

@@ -1,0 +1,25 @@
+name: "✍️ Create a Task"
+description: Track a specific change or experiment.
+labels: ["Type/Task"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What needs to be done and how will you verify completion?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Which provisioner version or commit does this concern?
+    validations:
+      required: false
+  - type: input
+    id: relatedIssue
+    attributes:
+      label: Related Issue
+      description: Link the parent epic or milestone issue.
+    validations:
+      required: false

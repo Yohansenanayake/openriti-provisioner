@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Read the project proposal
+    url: https://github.com/Yohansenanayake/openriti-provisioner/blob/main/docs/proposal.md
+    about: Review the scope and milestones before suggesting a change.

@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+kubeconfig*
+*.kubeconfig
+.kube/
+.azure/
+*.pem
+*.key
+*.pfx
+*.tfstate*
+.terraform/
+*.tfvars
+*.local.yaml
+*.local.yml
+.DS_Store
